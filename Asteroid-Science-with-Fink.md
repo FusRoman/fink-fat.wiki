@@ -18,4 +18,6 @@ To know how Fink give the Solar System Candidates tag, we can refer to the aster
 Knowing the set of known solar system object, we wanted to create a method that allow us to track the new asteroids over time via the alert stream of ZTF. To do that, we have explored the dynamics of the known solar system object in terms of sky velocity and magnitude evolution.
 All the exploration work have been done in a jupyter notebook that compile all our observations and conclusions.
 
+The values seen in the cumulative distributions in the notebook will be used to set the parameters of our linkage algorithm.
+
 This notebook can be found [here](https://github.com/FusRoman/Asteroids_and_Associations/blob/main/asteroid_study/SolarSystemObjectDatabaseExploration.ipynb)
