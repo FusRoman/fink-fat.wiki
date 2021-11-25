@@ -12,3 +12,5 @@ You are invited to click on the Solar System panel to observed the light curve a
 ## A&A purpose 
 The other tag output by the asteroid science module in Fink is 'Solar System Candidates'. It is a set of alerts that behave like solar system object but not detected by the cross-match with the MPC database. All of these alerts belonging to this set can be potential new solar system object or something else. The goal of A&A is the detection of new trajectories in the set of Solar System Candidates alerts.
 
+To know how Fink give the Solar System Candidates tag, we can refer to the asteroid science module documentation.
+
