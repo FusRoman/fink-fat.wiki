@@ -14,3 +14,8 @@ The other tag output by the asteroid science module in Fink is 'Solar System Can
 
 To know how Fink give the Solar System Candidates tag, we can refer to the asteroid science module documentation.
 
+## Idea behind A&A
+Knowing the set of known solar system object, we wanted to create a method that allow us to track the new asteroids over time via the alert stream of ZTF. To do that, we have explored the dynamics of the known solar system object in terms of sky velocity and magnitude evolution.
+All the exploration work have been done in a jupyter notebook that compile all our observations and conclusions.
+
+This notebook can be found [here](https://github.com/FusRoman/Asteroids_and_Associations/blob/main/asteroid_study/SolarSystemObjectDatabaseExploration.ipynb)
