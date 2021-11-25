@@ -10,7 +10,3 @@ The project is organised into two main files. Each functions are documented and 
   * (4) observations and observations : the old observations from the previous nights are associated with the new observation from the new night.
 
 The four associations are applied in this order during the night to night association process and each kind of associations are mutualy exclusive. It means that if a trajectory, a tracklet or an observation is associated during a step then it is removed for the other step of the association. Moreover, the observations associated during the intra night step are removed from the set of new observations for the night to night step.
-
-## Association Process
-
-At the beginning, no trajectory exist, it is necessary to apply an intra night association to create the first trajectories. The set of the old observations are created with the non associated observation. 
