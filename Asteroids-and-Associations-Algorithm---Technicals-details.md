@@ -12,3 +12,10 @@ The project is organised into two main files. Each functions are documented and 
 ## Association process
 
 The four associations are applied in this order during the night to night association process and each kind of associations are mutualy exclusive. It means that if a trajectory, a tracklet or an observation is associated during a step then it is removed for the other step of the association. Moreover, the observations associated during the intra night step are removed from the set of new observations for the night to night step.
+
+## Parameters
+The linkage algorithm used a number of paramters to perform the association. The common parameters between the intra and the inter night association are :
+* separation criterion : the separation limit between two alerts to be associated
+* magnitude criterion : the maximum of magnitude difference that can occur between two alerts. This parameters exist in two version, one to apply the mgnitude limit between alert that have been observed in the same filte and the other to apply between two alerts not observed in the same filter.
+
+The angle criterion is specific to the inter night association and used to constraint the aperture angle during the association process. This angle computation needs three observation to be performed and can only be applied during associations that involved trajectories.
