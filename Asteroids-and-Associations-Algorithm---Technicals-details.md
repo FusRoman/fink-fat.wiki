@@ -11,7 +11,19 @@ The project is organised into two main files. Each functions are documented and 
 
 ## Association process
 
-The four associations are applied in this order during the night to night association process and each kind of associations are mutualy exclusive. It means that if a trajectory, a tracklet or an observation is associated during a step then it is removed for the other step of the association. Moreover, the observations associated during the intra night step are removed from the set of new observations for the night to night step.
+The four types of associations are applied in that order during the night to night association process and each kind of associations are mutualy exclusive. It means that if a trajectory, a tracklet or an observation is associated during a step then it is removed for the other step of the association. Moreover, the observations associated during the intra night step are removed from the set of new observations for the night to night step.
+
+## Inputs of the association algorithm
+The association algorithm have 3 main input named trajectory_df, old_observation and new_observation. All are pandas dataframe and need to have some column requirement in order to execute the algorithm.
+* All inputs need at least the following columns :
+  * ra : right ascension
+  * dec : declinaison
+  * dcmag : apparent magnitude
+  * fid : photometric filter used during the observation
+  * candid : alert id
+  * nid : night identifer of the observation night
+  * jd : julian date of the observations
+  * trajectory_id : the trajectory identifier assign by the association algorithm
 
 ## Parameters
 The linkage algorithm used a number of parameters to perform the association. The common parameters between the intra and the inter night association are :
