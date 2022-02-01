@@ -9,12 +9,12 @@ Two tags are added to the alerts by this module. One of this tag are 'Solar Syst
 
 You are invited to click on the Solar System panel to observed the light curve and the sky trajectories of this object. The sky trajectories of this object is expressed in the equatorial coordinates system and can produced some weird trajectories due to the object orbit around the sun, the earth rotation and others interactions in the solar system. These solar system objects visible in the science portal are already known object. These alerts have been cross-matched with the [Minor Planet Center](https://www.minorplanetcenter.net/iau/mpc.html) by ZTF. Fink recover these alerts and plot it into the science portal.
 
-## A&A purpose 
+## FAT purpose 
 The other tag output by the asteroid science module in Fink is 'Solar System Candidates'. It is a set of alerts that behave like solar system object but not detected by the cross-match with the MPC database. All of these alerts belonging to this set can be potential new solar system object or something else. The goal of A&A is the detection of new trajectories in the set of Solar System Candidates alerts.
 
 To know how Fink give the Solar System Candidates tag, we can refer to the asteroid science module documentation.
 
-## Idea behind A&A
+## Idea behind FAT
 Knowing the set of known solar system object, we wanted to create a method that allow us to track the new asteroids over time via the alert stream of ZTF. To do that, we have explored the dynamics of the known solar system object in terms of sky velocity and magnitude evolution.
 All the exploration work have been done in a jupyter notebook that compile all our observations and conclusions.
 
