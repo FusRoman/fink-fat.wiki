@@ -9,6 +9,8 @@ Two tags are added to the alerts by this module. One of this tag are 'Solar Syst
 
 The FINK Science portal provide many informations for the SSO alerts by clinking on the Solar System panel. 
 
+![](https://github.com/FusRoman/FINK-Asteroids-Tracker/blob/main/data/WIKI_IMAGE/sso_fink_main_pages.png)
+
 ## FAT purpose 
 The other tag output by the asteroid science module in Fink is 'Solar System Candidates'. It is a set of alerts that behave like solar system object but not detected by the cross-match with the MPC database. All of these alerts belonging to this set can be potential new solar system object or something else. The goal of FAT is the detection of new trajectories in this set of Solar System Candidates alerts. At the end, we expect to have a set of trajectories form of Solar System Candidates and a set of alone observations. This set of alone observations will be useful for the research of other transient objects. 
 
