@@ -7,10 +7,10 @@ The documentation of this module can be found [here](https://github.com/astrolab
 
 Two tags are added to the alerts by this module. One of this tag are 'Solar System MPC'. These alerts can be observed with the fink science portal via the Solar System tab. One example of Solar System object can be found [here](https://fink-portal.org/ZTF21aakkltu). 
 
-You are invited to click on the Solar System panel to observed the light curve and the sky trajectories of this object. The sky trajectories of this object is expressed in the equatorial coordinates system and can produced some weird trajectories due to the object orbit around the sun, the earth rotation and others interactions in the solar system. These solar system objects visible in the science portal are already known object. These alerts have been cross-matched with the [Minor Planet Center](https://www.minorplanetcenter.net/iau/mpc.html) by ZTF. Fink recover these alerts and plot it into the science portal.
+The FINK Science portal provide many informations for the SSO alerts by clinking on the Solar System panel. 
 
 ## FAT purpose 
-The other tag output by the asteroid science module in Fink is 'Solar System Candidates'. It is a set of alerts that behave like solar system object but not detected by the cross-match with the MPC database. All of these alerts belonging to this set can be potential new solar system object or something else. The goal of FAT is the detection of new trajectories in the set of Solar System Candidates alerts.
+The other tag output by the asteroid science module in Fink is 'Solar System Candidates'. It is a set of alerts that behave like solar system object but not detected by the cross-match with the MPC database. All of these alerts belonging to this set can be potential new solar system object or something else. The goal of FAT is the detection of new trajectories in this set of Solar System Candidates alerts. At the end, we expect to have a set of trajectories form of Solar System Candidates and a set of alone observations. This set of alone observations will be useful for the research of other transient objects. 
 
 To know how Fink give the Solar System Candidates tag, we can refer to the asteroid science module documentation.
 
