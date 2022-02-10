@@ -3,7 +3,8 @@ Welcome to the Fink Asteroids Tracker (FAT) wiki!
 # Overview
 
 * What is FAT ?
-  * Asteroids and Associations is a system hosted on the fink broker able to detect new asteroids trajectories with a linkage algorithm that running night by night.
+  * The FINK Asteroids Tracker (FAT) is a system hosted on the fink broker able to detect new asteroids trajectories with a linkage algorithm that running night by night.
+
 * What are FAT goals ?
   * FAT is developed to extend Fink capabilities to discover new asteroids in the Solar System System. It provide a set of trajectories that are updated each night according to the stream of incoming Solar System Candidates.
 
