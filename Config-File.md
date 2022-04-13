@@ -5,7 +5,7 @@ The configuration files of fink-fat are parse with the configparser library of p
 
 The config file is divided in section and each section contains some entries. An example of config file can be found [here](https://github.com/FusRoman/fink-fat/blob/issue/64/trajectories_merger/fink_fat/data/fink_fat.conf). It is also the default config file read by fink-fat.
 
-## Desciption of each sections and their corresponding entries
+## Description of each sections and their corresponding entries
 ### TW_PARAMS
 * trajectory_keep_limit: The time (in day) during a trajectories are keep for the associations process since the last update of the trajectory. After this periods, the trajectories are removed from the set of trajectories candidates.
 * old_observation_keep_limit: The time (in day) during an old observations are keep in order to extend a trajectories.
