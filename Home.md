@@ -1,4 +1,4 @@
-Welcome to the Fink Asteroids Tracker (FAT) wiki!
+Welcome to the Fink Asteroids Tracker (FINK-FAT) wiki!
 
 # Overview
 
